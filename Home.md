@@ -5,6 +5,8 @@ M_brola_uRis [Rayon lumineuxვи](https://fr.wikipedia.org/wiki/Rayon_lumineux)
 
 https://github.com/aibolem/mbrola-voices/wiki
 
+Voices & dict's: https://github.com/aibolem/mbrola-voices/releases/tag/0.0
+
 https://github.com/aibolem/mbrola-voices/releases/edit/3.5
 
 https://espeak.sourceforge.net/mbrola.html
