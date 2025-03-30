@@ -5,6 +5,8 @@ M_brola_uRis [Rayon lumineuxვи](https://fr.wikipedia.org/wiki/Rayon_lumineux)
 
 https://github.com/aibolem/mbrola-voices/wiki
 
+https://web.archive.org/web/20120428001643/http://www.tcts.fpms.ac.be/synthesis/mbrola/mbrcopybin.html
+
 # MBROLA voices database
 
 This project provides list of [MBROLA](https://github.com/numediart/MBROLA) speech synthesizer voices. It is intended to provide easier collaboration and automatic updates for individual users and packagers.
