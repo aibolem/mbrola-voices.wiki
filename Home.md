@@ -24,6 +24,8 @@ https://web.archive.org/web/20120423063942/http://www.tcts.fpms.ac.be/synthesis/
 
 ![image](https://github.com/user-attachments/assets/0c4aaf62-a190-4f8c-8796-15216d75efdd)
 
+# Turtorial: https://freetts.sourceforge.io/mbrola/README.html
+
 
 # MBROLA voices database
 
