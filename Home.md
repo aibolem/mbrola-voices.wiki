@@ -7,6 +7,11 @@ https://github.com/aibolem/mbrola-voices/wiki
 
 https://github.com/aibolem/mbrola-voices/releases/edit/3.5
 
+https://espeak.sourceforge.net/mbrola.html
+
+![image](https://github.com/user-attachments/assets/e3bd47cc-f8da-46f4-9230-b54f3c520a07)
+
+
 https://web.archive.org/web/20120428001643/http://www.tcts.fpms.ac.be/synthesis/mbrola/mbrcopybin.html
 
 https://web.archive.org/web/20120423063942/http://www.tcts.fpms.ac.be/synthesis/mbrola/mbrolatools.html
