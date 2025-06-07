@@ -1,6 +1,12 @@
 [Welcome to the mbrola-voices wiki!
 ](https://github.com/aibolem/mbrola-voices/wiki/Home)
 
+
+https://github.com/aibolem/mbrola-voices/blob/master/data/hn1/README.txt
+
+![image](https://github.com/user-attachments/assets/09ea42b4-cf36-4b87-ad40-cfdee9aa0331)
+
+
 M_brola_uRis [Rayon lumineuxვи](https://fr.wikipedia.org/wiki/Rayon_lumineux)
 
 https://github.com/aibolem/mbrola-voices/wiki
