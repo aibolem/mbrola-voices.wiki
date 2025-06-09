@@ -1,6 +1,8 @@
-free TTS
+[free_TTS_and_TTP](https://github.com/aibolem/mbrola-voices/wiki/free_TTS_and_TTP)
 
+lokalt:  L:\Clones_github\TTS
 
+lokalt: L:\Clones_github\TTP
 
 https://stackoverflow.com/questions/26236562/mbrola-voices-with-freetts-windows
 
