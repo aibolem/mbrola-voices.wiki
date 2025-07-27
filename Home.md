@@ -9,6 +9,9 @@ https://github.com/aibolem/mbrola-voices/blob/master/data/hn1/README.txt
 
 ![image](https://github.com/user-attachments/assets/09ea42b4-cf36-4b87-ad40-cfdee9aa0331)
 
+https://github.com/ttop32/MouseTooltipTranslator/issues/190
+
+# Add new tts subtitle readers based on natural beautiful voices of Yandex inspired by the open-source extension Voice-over-translation
 
 M_brola_uRis [Rayon lumineuxვи](https://fr.wikipedia.org/wiki/Rayon_lumineux)
 
